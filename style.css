@@ -1,0 +1,121 @@
+*{
+  margin: 0px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+background-color: white;
+text-align: center;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+padding: 30px;
+}
+
+h1{
+  font-size: 2.9rem;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: rgb(209, 121, 7);
+  }
+
+p{
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: rgb(0, 0, 0);
+}
+
+#update{
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: rgb(0, 0, 0);
+}
+
+#btn1, #btn2, #start, #stop{
+  border: solid 0px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  width: 100px;
+  height: 40px;
+  color:rgb(255, 255, 255); 
+  background-color:rgb(209, 121, 7) ;
+}
+
+#btn1:hover, #btn2:hover, #start:hover, #stop:hover {
+  color: black;
+  background-color: #ffffff;
+  transform: translateY(-2px);
+  }
+
+  h2{
+    font-size: 2.9rem;
+    font-weight: 400;
+    margin-top: 70px;
+    color: rgb(209, 121, 7);
+    margin-bottom: 10px;
+    }
+
+    h3{
+      font-size: 2.9rem;
+      font-weight: 400;
+      margin-top: 70px;
+      color: rgb(209, 121, 7);
+      margin-bottom: 10px;
+      }
+
+  form{
+    border-radius: 30px;
+    background: #91580d;
+background: linear-gradient(20deg,rgba(145, 88, 13, 1) 0%, rgba(131, 89, 37, 1) 36%, rgba(128, 89, 42, 1) 26%, rgba(209, 121, 7, 1) 100%);
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto;
+  }
+
+  label{
+    margin-top: 8px;
+    margin-bottom: 8px;
+    display: block;
+    color: rgb(255, 255, 255);
+    font-size: 1.2rem;
+    }
+
+    input{
+      margin-top:  8px;
+      margin-bottom: 8px;
+      border: none;
+      border-radius: 20px;
+      background-color: antiquewhite;
+      width: 100%;
+      height: 40px;
+      color: rgb(0, 0, 0);
+      font-size: 1.2rem;
+      }
+
+      input[type="text"] {
+        width: 100%;
+        padding: 10px 14px;
+        margin-bottom: 12px;
+        border: 1.5px solid #d1d5db;
+        border-radius: 8px;
+        font-size: 1rem;
+        text-align: left;
+        }
+        
+  #Id_Clock{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    background: #91580d;
+background: linear-gradient(20deg,rgba(145, 88, 13, 1) 0%, rgba(131, 89, 37, 1) 36%, rgba(128, 89, 42, 1) 26%, rgba(209, 121, 7, 1) 100%);
+    padding: 40px;
+    width: 300px;
+    margin: 20px auto;
+    min-height: 100px;
+    color: white;
+    }
+
+    
