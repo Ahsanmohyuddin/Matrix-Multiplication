@@ -30,46 +30,46 @@ btn.addEventListener("click",function(){
 )
 
 
-const start = performance.now();
-const a = Array.from({ length: 100 }, () => Array(100).fill(5));
-const b = Array.from({ length: 100 }, () => Array(100).fill(2));
+// const start = performance.now();
+// const a = Array.from({ length: 100 }, () => Array(100).fill(5));
+// const b = Array.from({ length: 100 }, () => Array(100).fill(2));
 
-let c=[];
-let promises=[];
-for(let i=0; i<a.length; i++ ){
-  c[i] = [];
+// let c=[];
+// let promises=[];
+// for(let i=0; i<a.length; i++ ){
+//   c[i] = [];
 
-  let onestep=new  Promise((resolve, reject)=>{
-  resolve("First");
-   })
-   promises.push(onestep);
+//   let onestep=new  Promise((resolve, reject)=>{
+//   resolve("First");
+//    })
+//    promises.push(onestep);
 
-  for(let j=0; j<b.length; j++){
-  let sum =0;
-  let twostep=new  Promise((resolve, reject)=>{
-    resolve("Second");
+//   for(let j=0; j<b.length; j++){
+//   let sum =0;
+//   let twostep=new  Promise((resolve, reject)=>{
+//     resolve("Second");
   
- })
- promises.push(twostep);
-for(k=0; k<b.length; k++){
-  let thirdstep=new  Promise((resolve, reject)=>{
-    resolve("third");
-    })
-    promises.push(thirdstep);
-sum +=a[i][k]*b[k][j];
-}
+//  })
+//  promises.push(twostep);
+// for(k=0; k<b.length; k++){
+//   let thirdstep=new  Promise((resolve, reject)=>{
+//     resolve("third");
+//     })
+//     promises.push(thirdstep);
+// sum +=a[i][k]*b[k][j];
+// }
 
-c[i][j] = sum;
-  }
-  }
-Promise.all(promises)
-.then((values)=>{
-  console.log("sum", values);
-  console.table(c)
-  const end = performance.now();
-console.log("Execution Time:", end - start, "ms");
+// c[i][j] = sum;
+//   }
+//   }
+// Promise.all(promises)
+// .then((values)=>{
+//   console.log("sum", values);
+//   console.table(c)
+//   const end = performance.now();
+// console.log("Execution Time:", end - start, "ms");
 
-})
+// })
 // using promises max execution time value is 1057.9ms 
 
 // const satart = performance.now();
